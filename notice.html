@@ -32,7 +32,7 @@ body{
   font-size:17px; word-break:keep-all; overflow-wrap:break-word;
   -webkit-font-smoothing:antialiased;
 }
-.wrap{max-width:620px;margin:0 auto;padding:0 18px 56px;}
+.wrap{max-width:620px;margin:0 auto;padding:0 20px 56px;}
 strong{font-weight:800;}
 .hl{color:var(--green-d);font-weight:800;}
 .hl-navy{color:var(--navy2);font-weight:800;}
@@ -85,7 +85,8 @@ header.hero{
 .g-ic.g3{background:var(--amber-bg);}
 .glance .g-tx{min-width:0;}
 .glance .g-tx b{display:block;font-size:18px;font-weight:900;letter-spacing:-.3px;line-height:1.35;}
-.glance .g-tx span{display:block;font-size:13.5px;color:var(--gray);line-height:1.45;margin-top:1px;}
+.glance .g-tx>span{display:block;font-size:13.5px;color:var(--gray);line-height:1.45;margin-top:1px;}
+.glance .g-n{color:var(--green-d);font-size:20px;letter-spacing:-.5px;}
 
 /* ---------- section ---------- */
 section{background:var(--card);border:1px solid var(--line);border-radius:20px;margin:20px 0 0;padding:24px 20px;box-shadow:0 3px 14px rgba(23,35,61,.05);}
@@ -201,7 +202,7 @@ footer p{font-size:12.5px;color:#8290a8;line-height:1.6;}
 <header class="hero">
   <div class="hero-in">
     <div class="org"><b>상지대학교 교수학습개발센터(CTL)</b> · 2026학년도 2학기 학습역량강화 프로그램</div>
-    <h1>[상지대 CTL]<br>AI English 종강·방학 학습 안내</h1>
+    <h1>[상지대 CTL] AI English<br>종강·방학 학습 안내</h1>
     <p class="sub">기말고사 고생 많으셨습니다. 방학 잘 보내시면서, <strong>학습 종료일까지 남은 4주</strong>만 마무리해 주세요.</p>
     <div class="dday">
       <b>4주 남음</b>
@@ -222,7 +223,7 @@ footer p{font-size:12.5px;color:#8290a8;line-height:1.6;}
       </li>
       <li>
         <span class="g-ic g2" aria-hidden="true">⏱</span>
-        <span class="g-tx"><b><span class="num">280분</span>만 채우면 이수</b><span>지금부터 하루 10분이면 충분합니다</span></span>
+        <span class="g-tx"><b><span class="g-n num">280분</span>만 채우면 이수</b><span>지금부터 하루 10분이면 충분합니다</span></span>
       </li>
       <li>
         <span class="g-ic g3" aria-hidden="true">✅</span>
@@ -241,7 +242,7 @@ footer p{font-size:12.5px;color:#8290a8;line-height:1.6;}
   <!-- ================= 이수 기준 3가지 ================= -->
   <section>
     <span class="kicker k-green">이수 기준</span>
-    <h2>이수는 이 <span class="hl">3가지</span>뿐입니다</h2>
+    <h2>이수는 <span class="hl">3가지</span>만 채우면 됩니다</h2>
     <p class="lede">세 항목을 모두 채우면 이수 완료입니다.</p>
 
     <ol class="req">
