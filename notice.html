@@ -135,6 +135,62 @@ section>h2{font-size:clamp(21px,5.4vw,24px);line-height:1.36;font-weight:900;let
 .notest .nt-b{display:block;font-size:14.6px;line-height:1.62;}
 .notest .nt-s{display:block;margin-top:8px;font-weight:800;line-height:1.5;}
 
+/* ---------- 단체 계정 정보 ---------- */
+.acct{
+  margin-top:14px;background:#f4f8fe;border:1.5px solid #c9dcf5;border-radius:16px;
+  padding:4px 16px 12px;
+}
+.acct .ar-row{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:11px 0;border-top:1px solid #e3ecf8;
+}
+.acct .ar-row:first-child{border-top:0;}
+.acct .lb{font-size:14px;font-weight:800;color:var(--gray);letter-spacing:.2px;}
+.acct .val{font-size:19px;font-weight:900;color:var(--navy2);letter-spacing:-.3px;line-height:1.2;}
+.acct .val.pw{font-size:27px;color:var(--green-d);letter-spacing:.5px;}
+.acct .note{
+  font-size:13.5px;color:var(--gray);line-height:1.55;
+  padding-top:10px;border-top:1px dashed #cddcf2;
+}
+
+/* ---------- 사전 레벨테스트 예외 안내 ---------- */
+.warn{
+  display:flex;gap:10px;align-items:flex-start;margin-top:14px;
+  background:var(--amber-bg);border:1.5px solid #f2d3a4;border-radius:14px;
+  padding:14px 15px;font-size:14.8px;color:#6d3d05;line-height:1.62;
+}
+.warn b{color:#7a4203;}
+.warn .tx{min-width:0;flex:1;}
+.warn .wt{display:block;font-size:16.5px;font-weight:900;letter-spacing:-.25px;line-height:1.42;color:#8a4b05;margin-bottom:6px;}
+.warn .wb{display:block;}
+.warn .wb+.wb{margin-top:8px;}
+.warn .wb strong{color:var(--red);font-weight:900;}
+.fix{list-style:none;margin:11px 0 4px;display:grid;gap:8px;}
+.fix li{
+  display:flex;align-items:flex-start;gap:9px;background:#fff;border:1px solid #f0d6ad;
+  border-radius:12px;padding:9px 11px;font-size:15px;color:#5c3606;line-height:1.5;
+}
+.fix .fn{
+  flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:#a35a06;color:#fff;
+  font-size:12.5px;font-weight:900;display:flex;align-items:center;justify-content:center;margin-top:.12em;
+}
+.fix .kbtn{
+  display:inline-block;background:var(--green-d);color:#fff;font-weight:900;
+  border-radius:8px;padding:1px 8px;font-size:14px;line-height:1.45;
+}
+
+.tagrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:8px;}
+.tagrow .tag{margin-top:0;}
+.jump{font-size:13.5px;font-weight:800;color:var(--blue);text-decoration:underline;text-underline-offset:2px;}
+
+.more{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  margin-top:14px;padding:13px 16px;border-radius:14px;text-decoration:none;
+  background:#f6f8fd;border:1px solid #e2e8f4;font-size:15px;color:var(--ink2);font-weight:800;
+}
+.more small{display:block;font-size:12.8px;font-weight:600;color:var(--gray);margin-top:2px;line-height:1.45;}
+.more .ar{font-size:17px;color:var(--blue);}
+
 /* ---------- 장학금 ---------- */
 .money-total{
   display:flex;flex-direction:column;align-items:flex-start;gap:3px;
@@ -253,8 +309,11 @@ footer p{font-size:12.5px;color:#8290a8;line-height:1.6;}
       <li>
         <span class="n">1</span>
         <h3>사전 레벨테스트 <span class="hl-navy">1회</span></h3>
-        <p>학습 시작 전 <strong>3~5분</strong>이면 끝납니다. 이미 하셨다면 통과입니다.</p>
-        <span class="tag tag-green">1회만 하면 됨</span>
+        <p>학습 시작 전 <strong>3~5분</strong>이면 끝납니다(단어·문장·발음 3영역). 이미 하셨다면 통과입니다.</p>
+        <div class="tagrow">
+          <span class="tag tag-green">1회만 하면 됨</span>
+          <a class="jump" href="#leveltest">진행 방법 보기 ↓</a>
+        </div>
       </li>
       <li>
         <span class="n">2</span>
@@ -278,6 +337,50 @@ footer p{font-size:12.5px;color:#8290a8;line-height:1.6;}
         <span class="nt-s">종료 후에는 <b>CAAM 만족도조사</b>만 참여하시면 됩니다!</span>
       </span>
     </div>
+  </section>
+
+  <!-- ================= 사전 레벨테스트 ================= -->
+  <section id="leveltest">
+    <span class="kicker k-blue">이수 기준 ① 진행 방법</span>
+    <h2>사전 레벨테스트, <span class="hl">이렇게</span> 하세요</h2>
+    <p class="lede">따로 신청할 필요 없이 <strong>로그인 후 모드를 선택하면 자동으로</strong> 시작됩니다. <strong class="num">3~5분</strong>이면 끝나고, 완료 즉시 내 수준에 맞는 문장이 배정됩니다.</p>
+
+    <ol class="req">
+      <li>
+        <span class="n">1</span>
+        <h3>로그인 후 <span class="hl-navy">자기주도학습</span> 선택</h3>
+        <p>‘플랭스쿨 – 학생용’ 앱에서 단체 계정(<span class="num">sj+학번</span>)으로 로그인하고, <strong>[자기주도학습으로 이동]</strong>을 누릅니다. 챌린지 팝업이 뜨면 <strong>X</strong>로 닫아 주세요.</p>
+      </li>
+      <li>
+        <span class="n">2</span>
+        <h3>AI 사전 레벨테스트 <span class="hl-navy">자동 시작</span></h3>
+        <p><strong>단어 · 문장 · 발음</strong> 3개 영역을 확인합니다. 문제를 풀면 바로 다음으로 넘어가고, <strong class="num">3~5분</strong>이면 끝납니다.</p>
+      </li>
+      <li>
+        <span class="n">3</span>
+        <h3>완료 즉시 <span class="hl-navy">맞춤 문장 배정</span></h3>
+        <p>진단 결과에 따라 내 수준에 맞는 문장이 <strong>바로</strong> 배정됩니다. 이제 매일 <strong>‘오늘의 학습’</strong>만 하면 됩니다.</p>
+      </li>
+    </ol>
+
+    <div class="warn">
+      <span aria-hidden="true">⚠️</span>
+      <span class="tx">
+        <b class="wt">테스트 화면 없이 바로 학습 화면이 나올 때</b>
+        <span class="wb"><strong>‘오늘의 학습’이나 ‘추가 학습’을 먼저 누르지 마세요.</strong> 테스트 없이 학습하면 정확한 진단 없이 기본 문장이 배정됩니다. 아래 순서로 테스트를 먼저 마쳐 주세요.</span>
+        <ol class="fix">
+          <li><span class="fn">1</span><span><b>프로필</b> 아이콘 터치</span></li>
+          <li><span class="fn">2</span><span>우측 상단 <b>설정</b> 선택</span></li>
+          <li><span class="fn">3</span><span><b>AI 레벨 테스트</b> 옆 <span class="kbtn">테스트 다시 하기</span> 버튼 터치</span></li>
+        </ol>
+        <span class="wb">테스트를 마친 뒤에 ‘오늘의 학습’을 시작하세요.</span>
+      </span>
+    </div>
+
+    <a class="more" href="https://dudwn1318-ops.github.io/ai-english-guide/" target="_blank" rel="noopener noreferrer">
+      <span>화면 사진으로 보는 전체 학생 가이드<small>STEP 04 사전 레벨테스트 · 예외 대처 가이드</small></span>
+      <span class="ar" aria-hidden="true">→</span>
+    </a>
   </section>
 
   <!-- ================= 장학금 ================= -->
@@ -320,9 +423,15 @@ footer p{font-size:12.5px;color:#8290a8;line-height:1.6;}
     <h2>로그인이 안 될 때</h2>
     <p class="lede">앱과 계정만 확인하면 바로 시작할 수 있습니다.</p>
 
+    <div class="acct" aria-label="단체 계정 로그인 정보">
+      <div class="ar-row"><span class="lb">아이디</span><b class="val num">sj+학번</b></div>
+      <div class="ar-row"><span class="lb">초기 비밀번호</span><b class="val pw num">2026</b></div>
+      <p class="note">직접 변경하셨다면 변경한 비밀번호를 입력하세요.</p>
+    </div>
+
     <ul class="steps">
       <li><span class="dot"></span><span><b>‘플랭스쿨 – 학생용’</b> 앱을 설치하세요. 일반 <b>‘플랭’</b> 앱이 아닙니다.</span></li>
-      <li><span class="dot"></span><span>로그인은 구글 계정이 아니라 센터에서 발급한 <b>단체 계정(<span class="num">sj+학번</span>)</b>으로 합니다.</span></li>
+      <li><span class="dot"></span><span>로그인은 구글 계정이 아니라 센터에서 발급한 <b>단체 계정(<span class="num">sj+학번</span>)</b>으로 합니다. 단체 인증은 <b>‘플랭 아이디로 로그인’</b>에서 하세요.</span></li>
       <li><span class="dot"></span><span>그래도 안 되면 학번 오기재일 수 있습니다. 센터로 문의해 주세요.</span></li>
     </ul>
 
